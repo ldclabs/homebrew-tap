@@ -7,7 +7,37 @@ on:
   pull_request:
 
 jobs:
-  test-bot:
+  tap-syntax:
+    runs-on: ubuntu-latest
+    container: ghcr.io/homebrew/brew:main
+    permissions:
+      actions: read
+      checks: read
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Set up Homebrew
+        id: set-up-homebrew
+        uses: Homebrew/actions/setup-homebrew@main
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Cache Homebrew Bundler RubyGems
+        uses: actions/cache@v6
+        with:
+          path: ${{ steps.set-up-homebrew.outputs.gems-path }}
+          key: ubuntu-latest-rubygems-${{ steps.set-up-homebrew.outputs.gems-hash }}
+          restore-keys: ubuntu-latest-rubygems-
+
+      - run: brew test-bot --only-cleanup-before
+
+      - run: brew test-bot --only-setup
+
+      # Style/readall/audit already cover every OS and architecture.
+      - run: brew test-bot --only-tap-syntax
+
+  formulae:
+    if: github.event_name == 'pull_request'
     strategy:
       matrix:
         # The dMsg and Anda packages for macOS require Apple Silicon.
@@ -40,15 +70,11 @@ jobs:
 
       - run: brew test-bot --only-setup
 
-      # Style/readall/audit already cover every OS and architecture.
-      - run: brew test-bot --only-tap-syntax
-        if: matrix.os == 'ubuntu-latest'
       - run: brew test-bot --only-formulae
-        if: github.event_name == 'pull_request'
 
       - name: Upload bottles as artifact
-        if: always() && github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
+        if: always()
+        uses: actions/upload-artifact@v7
         with:
           name: bottles_${{ matrix.os }}
           path: "*.bottle.*"
