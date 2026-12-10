@@ -1,6 +1,6 @@
 cask "dmsg-desktop" do
-  version "2.1.1"
-  sha256 "6a44d4a9455a820b33022b013c1f8d8585fd195fd3203f308ad432bfe4b86ece"
+  version "2.2.0"
+  sha256 "f4e4a8ded623c92e3432b79d927019108719840b8f7998ed7360bf00d7396ae6"
 
   url "https://github.com/ldclabs/ic-panda/releases/download/#{version}/dMsg-mac-arm64.dmg"
   name "dMsg"
