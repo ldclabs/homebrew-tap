@@ -5,21 +5,21 @@ class Cbor2Cli < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.1/cbor-macos-arm64", using: :nounzip
-      sha256 "a7f588578d34b27df5029792a5a0aa655ec981d1dc4c5352731ac884d5cf7c08"
+      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.2/cbor-macos-arm64", using: :nounzip
+      sha256 "09dd6bda529f971917343c270b502fd53abed0c447b7ad632468861f48cc05bf"
     else
-      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.1/cbor-macos-x86_64", using: :nounzip
-      sha256 "578e761a015572c7f66b50a95c0ed3fa333f16fe83bdb10e1c696c3be6ef0981"
+      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.2/cbor-macos-x86_64", using: :nounzip
+      sha256 "50b4daa132ec200b9a2d8cb9a4ffbc427110cba8f5106297794e1a2c9f2d9749"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.1/cbor-linux-arm64", using: :nounzip
-      sha256 "4fa869965ebcf1b982ef0b746635cf34bc786c1ecfe6ed6c1dafe93f7601f22e"
+      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.2/cbor-linux-arm64", using: :nounzip
+      sha256 "01cf8ad1ba93c847630bdb45b61dcbb61d2aa3b8f4e83feb876b8f9dc0085138"
     else
-      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.1/cbor-linux-x86_64", using: :nounzip
-      sha256 "2764fcc11baf3595b11da0bb1c27992e6d6cfc0f145694344016cc4a7663856f"
+      url "https://github.com/ldclabs/cbor2/releases/download/v1.3.2/cbor-linux-x86_64", using: :nounzip
+      sha256 "bfecd16c3b5c771b09af1d33965e2f4e651b38d124bbcb4d3e9475264899b416"
     end
   end
 
