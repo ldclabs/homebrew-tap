@@ -1,8 +1,8 @@
 class Dmsg < Formula
   desc "CLI and daemon for the private dMsg workspace and its agents"
   homepage "https://dmsg.net/"
-  url "https://github.com/ldclabs/ic-panda/releases/download/2.3.0/dmsg-macos-arm64", using: :nounzip
-  sha256 "381a7a3117068c8bf0ab3a994d4fafc875d6c24ae20919107f1302059a6e24e2"
+  url "https://github.com/ldclabs/ic-panda/releases/download/2.4.0/dmsg-macos-arm64", using: :nounzip
+  sha256 "51af4c8cc2a065c486784fe9df48ff62255af78389fee55dd6308546b4ff0094"
   license "Apache-2.0"
 
   on_macos do
@@ -11,12 +11,12 @@ class Dmsg < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/ldclabs/ic-panda/releases/download/2.3.0/dmsg-linux-arm64", using: :nounzip
-      sha256 "1d55691df62c4118b1430d895e5bae243f80acabfad486f123c6d3feacf20045"
+      url "https://github.com/ldclabs/ic-panda/releases/download/2.4.0/dmsg-linux-arm64", using: :nounzip
+      sha256 "17670ad33f166414d63785d32786091e79e8ae4988f19f979716824f3716cb97"
     end
     on_intel do
-      url "https://github.com/ldclabs/ic-panda/releases/download/2.3.0/dmsg-linux-x86_64", using: :nounzip
-      sha256 "9d0a786452d960c7794a84a7e90e18967524ac40b257a2b036f69bca89b3ec1e"
+      url "https://github.com/ldclabs/ic-panda/releases/download/2.4.0/dmsg-linux-x86_64", using: :nounzip
+      sha256 "76dc0c975d0b45270be1af1bef6fb9255314ef19d9d90f6b1efc50473939bf6b"
     end
   end
 
