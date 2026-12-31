@@ -1,6 +1,6 @@
 cask "anda-desktop" do
-  version "0.17.1"
-  sha256 "682f3d1734feb3ef0cbeb8dce6a1d02cde493ac51b4a4cf6fe12b5889e438afc"
+  version "0.18.0"
+  sha256 "43c234ba64ef63236766381badf3d65db2b5c436d242b354618054814aa00c06"
 
   url "https://github.com/ldclabs/anda-bot/releases/download/v#{version}/Anda-mac-arm64.dmg"
   name "Anda"
