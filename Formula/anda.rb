@@ -1,27 +1,27 @@
 class Anda < Formula
   desc "Local AI agent with a long-term memory brain"
   homepage "https://github.com/ldclabs/anda-bot"
-  url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.0/anda-macos-arm64", using: :nounzip
-  sha256 "3b732b8fdfb23dd584ee39cbd19730f382fc134113f2c738b1a9fb0882a48d0a"
+  url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.1/anda-macos-arm64", using: :nounzip
+  sha256 "3ff7de4da5a7e49f80179ae0b0640a6ac908d483f868db2d4f352e5ac2c18ee6"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
 
     resource "anda_launcher" do
-      url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.0/anda_launcher-macos-arm64", using: :nounzip
-      sha256 "bbf0d8cd245ba184440fa728247111fc3d992acfd792a2bdced6b7ae1de231cb"
+      url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.1/anda_launcher-macos-arm64", using: :nounzip
+      sha256 "873ff67beceb9411f56f27e4b9528d22d7f4ca5464b9cf57207c42d3bfabd30c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.0/anda-linux-arm64", using: :nounzip
-      sha256 "420a38244efcdee70cc34928c62967181253d1b6a557141220b50a3f080ae5c3"
+      url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.1/anda-linux-arm64", using: :nounzip
+      sha256 "ab88d0f9b4213ce0d1d28f33dd8dc3b26f05cef5238d9027d003f29234aeee7c"
     end
     on_intel do
-      url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.0/anda-linux-x86_64", using: :nounzip
-      sha256 "2b391d9664ee4c769f74e2c25de7a24a145b61e096f513ba20050cd862d08d86"
+      url "https://github.com/ldclabs/anda-bot/releases/download/v0.18.1/anda-linux-x86_64", using: :nounzip
+      sha256 "1028403185578a4aab6639ada074f2d437962957ad9d2a28cb604bebd084b6f2"
     end
   end
 
